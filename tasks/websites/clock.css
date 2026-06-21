@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:white;
+    min-height:100vh;
+}
+
+h1{
+    font-size:50px;
+    margin-bottom:40px;
+}
+
+.outer-box{
+    width:900px;
+    height:500px;
+
+    margin:20px auto;
+
+    background:#595959;
+
+    border-radius:90px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:
+    inset 8px 8px 20px rgba(255,255,255,0.2),
+    inset -8px -8px 20px rgba(0,0,0,0.3);
+}
+
+.inner-box{
+    width:760px;
+    height:330px;
+
+    background:#222;
+
+    border-radius:60px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+#date{
+    color:#7CFC00;
+
+    font-family:'Press Start 2P', cursive;
+
+    font-size:20px;
+
+    margin-bottom:60px;
+}
+
+.time-box{
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+}
+
+#time{
+    color:#7CFC00;
+
+    font-family:'Press Start 2P', cursive;
+
+    font-size:72px;
+}
+
+#ampm{
+    color:#7CFC00;
+
+    font-family:'Press Start 2P', cursive;
+
+    font-size:24px;
+
+    margin-top:18px;
+}
+
+@media(max-width:1000px){
+
+    .outer-box{
+        width:95%;
+        height:400px;
+    }
+
+    .inner-box{
+        width:90%;
+        height:280px;
+    }
+
+    #time{
+        font-size:40px;
+    }
+
+    #date{
+        font-size:12px;
+    }
+
+    #ampm{
+        font-size:15px;
+    }
+}

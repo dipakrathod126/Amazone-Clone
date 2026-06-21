@@ -1,0 +1,123 @@
+
+
+*{
+    padding: 0px;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.navbar{
+    height: 90px;
+    width: auto;
+    background-color: #131921;
+    border: 2px solid #131921;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+}
+
+
+
+.searchicon{
+
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    position: relative;
+    right: 50px;
+    background-color: #F3A847;
+    border: solid #F3A847;
+    height: 50px;
+    width: 50px;
+}
+
+.searchbar{
+    height: 50px;
+    width: 750px;
+    display: flex;
+    justify-items: center;
+}
+
+.panel{
+    height: 40px;
+    background-color: #232F3E;    
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+    display: flex;
+}
+
+.all{   
+    color: #fff;
+    
+}
+
+.option p{
+    display: inline;
+    justify-content: space-evenly;
+    margin-left: 10px;
+}
+
+.option{
+    display: flex;
+    color: #ffffff;
+    width: 95%;
+}
+
+.bgcov{
+    background-image: url(../assets/bgamz.jpg);
+    background-size: cover;
+    height: 550px;
+}
+.section{
+    
+}
+
+.shopbox{
+    display: flex;
+    justify-content: space-evenly ;
+    
+}
+
+
+.box{
+    border: 0.1px solid black;
+    background-color: #fff;
+    height: 390px;
+    width: 24%;
+    margin-top: 250px;
+    padding: 13px ;
+    box-shadow: 4px black;
+}
+
+
+.boximg1{
+    margin-top: 7%;
+    display: flex;
+    height: 27.5%;
+}
+
+.boximg1 img{
+    margin-left: 7px;
+}
+
+.box p{
+    margin-top: 13%;
+}
+.shopbox1{
+    display: flex;
+    justify-content: space-evenly ;
+    margin-top: -14%;
+}
+
+.bgcol{ `   
+    background-color: #000000;
+}
+
+universal selector(*)
+Id selector(#)
+class selector(.)
+Element selector(h1,h2,h3)
+Group Selector(div,)
